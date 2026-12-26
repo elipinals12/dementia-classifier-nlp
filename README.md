@@ -13,6 +13,12 @@ Participants describe the "Cookie Theft" picture, a standard cognitive-assessmen
 | Train | 398 | 51% | 49% |
 | Test | 100 | 53% | 47% |
 
+Two short anonymous excerpts:
+
+> **Control:** "well for one thing this boy's on the stool getting cookies . and his stool's about to fall . [...] the mother's drying dishes and water's running over ."
+
+> **Dementia:** "well why why they must they they must have put put something in the in the in something over here . [...] you gotta get the the thing out of the out of the yeah ? I guess so"
+
 ## Results
 
 Best configuration of each model, on the test set:
@@ -42,7 +48,7 @@ Caveats: the test set is small (one transcript = one point), and configurations 
 
 ## Data
 
-**Not included.** The transcripts come from [DementiaBank](https://dementia.talkbank.org/), which controls access to participant data. Transcripts, features derived from them, and notebook outputs that quoted them were removed from this repo. With your own access, load the transcripts in `data/data_processing.ipynb` (columns `input`, `output`) and run it from inside `data/` to rebuild the feature files the other notebooks read. The notebook's original Hugging Face source is no longer available.
+**Not included.** The transcripts come from [DementiaBank](https://dementia.talkbank.org/), which controls access to participant data. The full transcripts, features derived from them, and notebook outputs that quoted them were removed from this repo. With your own access, load the transcripts in `data/data_processing.ipynb` (columns `input`, `output`) and run it from inside `data/` to rebuild the feature files the other notebooks read. The notebook's original Hugging Face source is no longer available.
 
 ## Team
 
